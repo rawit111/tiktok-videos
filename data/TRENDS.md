@@ -10,7 +10,7 @@ is not a random sample. Captions and numbers only; the videos were not watched. 
   60-120 s 71k (26), over 120 s 32k (21). Long videos had the highest save rate (6.2%).
 - Caption keyword groups (rough, they overlap): mindset 135k median views (11 videos),
   how-to 61k (46) with a higher save rate than mindset (4.6% vs 3.3%).
-- Small accounts did break out (3.5k to 15k followers reaching 100k to 1.1M views).
+- Small accounts did break out (several under 15k followers reached 100k to 1.1M views).
 
 ## Angles that pulled views
 - Explain it so simply a child gets it ("for toddlers", "5 year old", "caveman"): 100k to 698k.
