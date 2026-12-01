@@ -8,6 +8,16 @@ Usage:
 Spec:
   {"scenes": [{"cap": "caption", "say": "spoken text", "min": 1.5, "draw": [element, ...]}]}
 
+Edit formats (see data/formats.json):
+  Scene: "enter": "punch" | "shake" | "flash" | "slide" | "glitch"  (short effect when the scene starts)
+         "push": true   (slow camera push-in on the drawing for the whole scene)
+  Element: "fx": "pop" | "slam" | "slide" | "shake" | "pulse" | "blink"; "fx": "type" on text (typewriter).
+           "side": "left" | "right" for fx slide.
+  {"t":"count","from":0,"to":50,"fmt":"${:,.0f}","x":540,"y":700,"size":220}   number that counts
+  {"t":"stamp","s":"MYTH","x":540,"y":760,"size":150}          boxed word, slams in
+  {"t":"cross","c":[x,y],"r":90}   {"t":"check","c":[x,y],"r":90}
+  {"t":"timer","c":[x,y],"r":150,"secs":3}                     visible countdown
+
 Canvas is 1080x1920. Keep drawings inside x 80-960, y 300-1300. Captions are placed at y 1390+.
 Every element accepts "at" (start, seconds), "dur" (draw-on time) and "alpha".
   {"t":"text","s":"-50%","x":540,"y":520,"size":200}          x,y = centre, baseline
@@ -25,6 +35,8 @@ W, H, FPS = 1080, 1920, 30
 MODELS = os.environ.get("KOKORO_DIR", "/home/claude/models")
 BASE_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 WARNINGS = set()
+FX = {None, "pop", "slam", "slide", "shake", "pulse", "blink", "type"}
+ENTERS = {None, "punch", "shake", "flash", "slide", "glitch"}
 
 def ease(x):
     x = min(1.0, max(0.0, x))
@@ -78,7 +90,61 @@ def rect(c, box, p=1.0, hatch=False, width=7, alpha=1.0, dash=None):
         c.restore()
     line(c, [(x0, y1), (x0, y0), (x1, y0), (x1, y1), (x0, y1)], p, width, dash, alpha)
 
+def centre(e):
+    if "x" in e:
+        return e["x"], e["y"] - e.get("size", 70) * 0.35
+    if "c" in e:
+        return e["c"]
+    if "box" in e:
+        x0, y0, x1, y1 = e["box"]
+        return (x0 + x1) / 2, (y0 + y1) / 2
+    if "pts" in e:
+        return tuple(np.mean(e["pts"], axis=0))
+    return (e.get("x0", 540) + e.get("x1", 540)) / 2, e.get("base", 900)
+
 def element(c, e, t):
+    """Draws one element with its optional movement effect."""
+    fx, at = e.get("fx") or ("slam" if e["t"] == "stamp" else None), e.get("at", 0)
+    if fx not in FX:
+        raise ValueError(f"unknown fx {fx!r}")
+    if t < at:
+        return
+    since = t - at
+    if fx == "type":
+        n = int(since / max(e.get("dur", 0.8), 0.01) * len(e["s"])) + 1
+        if n < len(e["s"]):
+            set_font(c, e.get("size", 70))
+            full, part = c.text_extents(e["s"]).width, c.text_extents(e["s"][:n])
+            text(c, e["s"][:n], e["x"] - full / 2 + part.width / 2, e["y"], e.get("size", 70), e.get("alpha", 1.0))
+            return
+        draw(c, dict(e, dur=0.01), t)
+        return
+    c.save()
+    x, y = centre(e)
+    scale, dx, dy = 1.0, 0.0, 0.0
+    if fx == "pop":
+        k = min(1.0, since / 0.35)
+        scale = 0.6 + 0.4 * ease(k) + 0.18 * np.sin(np.pi * k)
+    elif fx == "slam":
+        scale = 1 + 0.9 * (1 - ease(since / 0.22))
+        if 0.18 < since < 0.45:
+            dx = 12 * np.sin(since * 90)
+    elif fx == "slide":
+        dx = (-1 if e.get("side") == "left" else 1) * 900 * (1 - ease(since / 0.4))
+    elif fx == "shake" and since < 0.6:
+        dx, dy = 18 * np.sin(since * 70) * (1 - since / 0.6), 8 * np.cos(since * 55) * (1 - since / 0.6)
+    elif fx == "pulse":
+        scale = 1 + 0.05 * np.sin(since * 7)
+    elif fx == "blink" and since % 0.8 > 0.6:
+        c.restore()
+        return
+    c.translate(x + dx, y + dy)
+    c.scale(scale, scale)
+    c.translate(-x, -y)
+    draw(c, e, t)
+    c.restore()
+
+def draw(c, e, t):
     at, dur = e.get("at", 0), e.get("dur", 0.8)
     if t < at:
         return
@@ -126,6 +192,32 @@ def element(c, e, t):
         y = e["base"] - (e["base"] - e["top"]) * v / e["max"]
         rect(c, [e["x0"], y, e["x1"], e["base"]], 1, True, w, a)
         text(c, e.get("fmt", "{:,.0f}").format(v), (e["x0"] + e["x1"]) / 2, y - 40, e.get("size", 90), a)
+    elif kind == "count":
+        v = e.get("from", 0) + (e["to"] - e.get("from", 0)) * p
+        text(c, e.get("fmt", "{:,.0f}").format(v), e["x"], e["y"], e.get("size", 200), a)
+    elif kind == "stamp":
+        size = e.get("size", 140)
+        set_font(c, size)
+        half = c.text_extents(e["s"]).width / 2 + 40
+        text(c, e["s"], e["x"], e["y"], size, a * p)
+        rect(c, [e["x"] - half, e["y"] - size * 0.98, e["x"] + half, e["y"] + size * 0.28], 1, False, 10, a * p)
+    elif kind in ("cross", "check"):
+        (x, y), r = e["c"], e.get("r", 90)
+        if kind == "check":
+            line(c, [(x - r, y), (x - r * 0.3, y + r * 0.7), (x + r, y - r * 0.7)], p, e.get("w", 14), None, a)
+        else:
+            line(c, [(x - r, y - r), (x + r, y + r)], p * 2, e.get("w", 14), None, a)
+            line(c, [(x + r, y - r), (x - r, y + r)], p * 2 - 1, e.get("w", 14), None, a)
+    elif kind == "timer":
+        (x, y), r, secs = e["c"], e.get("r", 150), e.get("secs", 3)
+        left = max(0.0, secs - (t - at))
+        c.set_source_rgba(1, 1, 1, a)
+        c.set_line_width(12)
+        c.new_path()
+        if left > 0:
+            c.arc(x, y, r, -np.pi / 2, -np.pi / 2 + 2 * np.pi * left / secs)
+            c.stroke()
+        text(c, str(max(1, int(np.ceil(left)))), x, y + r * 0.34, int(r), a)
     else:
         raise ValueError(f"unknown element type {kind!r}")
 
@@ -141,27 +233,64 @@ def wrap(c, s, size, maxw):
             cur = trial
     return out + [cur]
 
-def frame(surface, scene, t):
+def frame(surface, scene, t, total=3.0):
     c = cairo.Context(surface)
     c.set_source_rgb(0, 0, 0)
     c.paint()
+    enter = scene.get("enter")
+    if enter not in ENTERS:
+        raise ValueError(f"unknown enter effect {enter!r}")
+    c.save()
+    if enter == "shake" and t < 0.45:
+        k = 1 - t / 0.45
+        c.translate(26 * k * np.sin(t * 75), 14 * k * np.cos(t * 60))
+    elif enter == "slide":
+        c.translate(1080 * (1 - ease(t / 0.35)), 0)
+    c.save()
+    zoom = 1.0
+    if enter == "punch":
+        zoom += 0.16 * (1 - ease(t / 0.3))
+    if scene.get("push"):
+        zoom += 0.08 * min(1.0, t / max(total, 0.1))
+    c.translate(540, 800)
+    c.scale(zoom, zoom)
+    c.translate(-540, -800)
     for e in scene.get("draw", []):
         element(c, e, t)
+    c.restore()
     lines = wrap(c, scene["cap"], 66, 820)
     if len(lines) > 3:
         WARNINGS.add(f"caption longer than 3 lines: {scene['cap']!r}")
     for i, ln in enumerate(lines):
         text(c, ln, 540, 1390 + i * 84, 66, ease(t / 0.2))
+    c.restore()
+    if enter == "flash" and t < 0.2:  # one soft flash, never a strobe
+        c.set_source_rgba(1, 1, 1, 0.55 * (1 - t / 0.2))
+        c.paint()
     surface.flush()
+    if enter == "glitch" and t < 0.3:
+        surface.flush()
+        px = np.ndarray((H, W, 4), dtype=np.uint8, buffer=surface.get_data())
+        rng = np.random.default_rng(int(t * FPS))
+        for _ in range(14):
+            top, tall = int(rng.integers(0, H - 90)), int(rng.integers(12, 90))
+            px[top:top + tall] = np.roll(px[top:top + tall], int(rng.integers(-90, 90)), axis=1)
+        surface.mark_dirty()
 
 def settle(scene):
-    return max([e.get("at", 0) + e.get("dur", 0.8) for e in scene.get("draw", [])] + [0.5])
+    ends = [e.get("at", 0) + (e.get("secs", 3) if e["t"] == "timer" else max(e.get("dur", 0.8), 0.6 if e.get("fx") else 0))
+            for e in scene.get("draw", [])]
+    return max(ends + [0.5])
+
+def moving(scene):
+    return scene.get("push") or any(e.get("fx") in ("pulse", "blink") for e in scene.get("draw", []))
 
 def preview(spec, out):
     tmp = tempfile.mkdtemp(prefix="prev_")
     for i, scene in enumerate(spec["scenes"]):
         s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-        frame(s, scene, settle(scene) + 0.1)
+        shown = dict(scene, draw=[{k: v for k, v in e.items() if not (k == "fx" and v == "blink")} for e in scene.get("draw", [])])
+        frame(s, shown, settle(scene) + 0.1)
         s.write_to_png(f"{tmp}/p_{i}.png")
     rows = (len(spec["scenes"]) + 4) // 5
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/p_%d.png", "-vf",
@@ -176,8 +305,8 @@ def encode(path, scene, n):
          "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     still_from, data = settle(scene) + 0.3, None
     for i in range(n):
-        if data is None or i / FPS <= still_from:
-            frame(s, scene, i / FPS)
+        if data is None or moving(scene) or i / FPS <= still_from:
+            frame(s, scene, i / FPS, n / FPS)
             data = bytes(s.get_data())
         ff.stdin.write(data)
     ff.stdin.close()

@@ -1,0 +1,156 @@
+{
+ "updated": "2026-12-01T07:20:00-05:00",
+ "formats": [
+  {
+   "id": "mito",
+   "name": "Mito o realidad",
+   "idea": "Abre con una creencia, la sella como MITO y muestra la verdad.",
+   "how": "Escena 1: la creencia; escena 2: stamp MYTH con enter shake; luego pruebas con cross/check.",
+   "for": "ideas que mucha gente cree",
+   "fx": [
+    "stamp",
+    "cross",
+    "check",
+    "shake"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "quiz",
+   "name": "A o B con reloj",
+   "idea": "Pregunta con dos opciones, cuenta regresiva y respuesta.",
+   "how": "Dos dibujos A y B, timer de 3 s, revelar con check y cross usando enter flash.",
+   "for": "gráficos y decisiones",
+   "fx": [
+    "timer",
+    "check",
+    "cross",
+    "flash"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "top3",
+   "name": "Cuenta regresiva 3-2-1",
+   "idea": "Tres errores o señales, del tercero al primero.",
+   "how": "Un número gigante por punto con fx slam; cada punto entra con slide.",
+   "for": "listas",
+   "fx": [
+    "slam",
+    "slide"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "versus",
+   "name": "Novato contra pro",
+   "idea": "Pantalla dividida en dos formas de hacer lo mismo.",
+   "how": "Línea al centro; izquierda con cross, derecha con check; elementos con fx slide desde cada lado.",
+   "for": "hábitos y comparaciones",
+   "fx": [
+    "slide",
+    "cross",
+    "check"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "numero",
+   "name": "El número que duele",
+   "idea": "Un número que sube o baja y sorprende, luego se explica.",
+   "how": "count grande en la primera escena con enter punch; barras que lo explican. Revisar el cálculo en código.",
+   "for": "matemáticas de riesgo",
+   "fx": [
+    "count",
+    "punch",
+    "pop"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "pensamientos",
+   "name": "Lo que piensas en el trade",
+   "idea": "Los pensamientos del trader se escriben mientras la gráfica se mueve.",
+   "how": "Texto con fx type sobre velas; el pensamiento malo se tacha con cross. Es un ejemplo, no una historia real.",
+   "for": "psicología",
+   "fx": [
+    "type",
+    "cross"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "suspenso",
+   "name": "¿Qué pasa después?",
+   "idea": "Gráfica de ejemplo en cámara lenta, pausa y desenlace.",
+   "how": "Velas con push, timer de 2 s y desenlace con enter punch. Decir que es un ejemplo.",
+   "for": "patrones y niveles",
+   "fx": [
+    "push",
+    "timer",
+    "punch"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "checklist",
+   "name": "Checklist antes de entrar",
+   "idea": "Casillas que se marcan una por una.",
+   "how": "Casillas rect con check con at escalonado; la que falla recibe cross con enter shake.",
+   "for": "rutinas",
+   "fx": [
+    "check",
+    "pop"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "rebobina",
+   "name": "Primero el desastre",
+   "idea": "Muestra el resultado malo, rebobina y explica qué salió mal.",
+   "how": "Escena 1 el golpe; escena 2 stamp REWIND con enter glitch; luego la causa. Ejemplo inventado dicho como ejemplo.",
+   "for": "errores",
+   "fx": [
+    "glitch",
+    "stamp"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "pizarron",
+   "name": "Explícalo como a un niño",
+   "idea": "Una sola figura que se va completando escena por escena.",
+   "how": "Repetir el dibujo y añadir una pieza por escena con push suave y pop en la pieza nueva.",
+   "for": "conceptos difíciles",
+   "fx": [
+    "push",
+    "pop"
+   ],
+   "status": "listo",
+   "since": "2026-12-01"
+  }
+ ],
+ "ideas": [
+  {
+   "date": "2026-12-01",
+   "name": "Marcador: miedo contra plan",
+   "idea": "Dos marcadores que suben según cada decisión de un ejemplo.",
+   "how": "Dos elementos count a cada lado, stamp al ganador."
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Encuentra el error",
+   "idea": "Una gráfica de ejemplo con un fallo escondido y reloj para buscarlo.",
+   "how": "Velas, timer de 3 s y circle con fx pop sobre el error."
+  }
+ ]
+}

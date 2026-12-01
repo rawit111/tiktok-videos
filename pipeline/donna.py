@@ -58,7 +58,7 @@ def build(posts, log, now):
             "shares": m.get("shares"), "like_pct": pct(m.get("reactions"), views),
             "watched_pct": pct(watch, secs) if watch else None,
             "tags": sorted({w.lower() for w in text.split() if w.startswith("#")}),
-            "topic": entry.get("topic"), "hook": entry.get("hook"), "angle": entry.get("angle"),
+            "topic": entry.get("topic"), "hook": entry.get("hook"), "angle": entry.get("angle"), "format": entry.get("format"),
             "status": "judged" if judged else "waiting"})
     items.sort(key=lambda r: (r["status"] != "judged", -(r["views"] or 0), r["date"]))
     judged = [r for r in items if r["status"] == "judged"]
@@ -90,7 +90,8 @@ def build(posts, log, now):
                 else "tarde (15-20)" if 15 <= h < 20 else "noche (20-5)"]
 
     return {"judged": len(judged), "waiting": len(items) - len(judged), "median": mid, "models": models,
-            "groups": [group("Duración", length), group("Hora (NY)", slot), group("Hashtag", lambda r: r["tags"])],
+            "groups": [g for g in (group("Duración", length), group("Hora (NY)", slot), group("Formato", lambda r: [r["format"]] if r["format"] else []),
+                                    group("Hashtag", lambda r: r["tags"])) if g["rows"]],
             "items": items[:100]}
 
 
