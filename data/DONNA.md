@@ -1,6 +1,6 @@
 # Donna - archivo de TikToks
 
-Actualizado 2026-12-01T07:02:27-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
+Actualizado 2026-12-01T07:08:49-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
 23 videos juzgados (48 h o más), 6 esperando.
 Medianas: 303 vistas, 7.2% likes por vista, 21.5% del video visto en promedio.
 
@@ -14,7 +14,7 @@ Medianas: 303 vistas, 7.2% likes por vista, 21.5% del video visto en promedio.
 ## Notas de Donna (2026-12-01)
 - THE OPEN es el mejor equilibrio: 453 vistas, 11.3% likes y 40% visto en 23 s. Copiar su largo y ritmo con tema nuevo.
 - TRADER es el récord (733 vistas), pero es un solo video: no es patrón todavía.
-- Videos de hasta 25 s: 9% likes y 27% visto (n=5). Apuntar a 20-25 s.
+- Videos de hasta 25 s: más likes (9%) y más % visto (27%, algo normal en videos cortos), n=5. Pero los de más de 35 s sacan más vistas (345.5 contra 268, n=8). Probar 20-25 s y comparar.
 - De noche rinde más: mediana 373 vistas (n=9) contra 202 al mediodía (n=12). Los videos más fuertes van a las 18:45 y 20:45.
 - #tradingforbeginners y #money van mejor (mediana 325) que #trader (186.5, n=6). Es una pista, no una prueba.
 - PREMARKET retiene poco (7.6% visto, dato provisional): mejorar los primeros 2 segundos.
