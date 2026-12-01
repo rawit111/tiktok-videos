@@ -1,0 +1,6 @@
+liquidity sweep
+opening range breakout
+order flow
+VWAP
+liquidity void
+loss recovery math

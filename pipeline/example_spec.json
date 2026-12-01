@@ -1,0 +1,13 @@
+{"scenes": [
+ {"cap": "Your stop is your seatbelt.", "say": "Your stop loss is your damn seatbelt!", "draw": [
+   {"t": "candles", "box": [120, 420, 940, 1080], "data": [[10,11,9.5,10.8],[10.8,12,10.6,11.7],[11.7,11.9,10.9,11.1],[11.1,12.6,11,12.4],[12.4,12.5,10.2,10.4],[10.4,10.6,8.8,9.0]], "dur": 1.2},
+   {"t": "line", "pts": [[120, 900], [940, 900]], "dash": [30, 18], "at": 1.2},
+   {"t": "text", "s": "STOP", "x": 540, "y": 1180, "size": 90, "at": 1.5}]},
+ {"cap": "Risk small. Stay in the game.", "draw": [
+   {"t": "bar", "x0": 390, "x1": 690, "base": 1220, "top": 560, "from": 1000, "to": 990, "max": 1000, "fmt": "${:,.0f}"},
+   {"t": "arrow", "pts": [[200, 1100], [200, 700]], "at": 0.8},
+   {"t": "circle", "c": [860, 800], "r": 70, "at": 1.0}]},
+ {"cap": "Follow for more. Not financial advice.", "draw": [
+   {"t": "text", "s": "FOLLOW", "x": 540, "y": 900, "size": 130},
+   {"t": "rect", "box": [220, 760, 860, 960], "at": 0.4}]}
+]}
