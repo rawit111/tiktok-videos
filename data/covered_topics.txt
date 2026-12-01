@@ -28,3 +28,8 @@ MACD
 bid ask spread
 position sizing
 cutting losers / moving your stop
+market vs limit orders
+trading journal
+support levels
+pattern day trader rule replaced
+reading a candlestick
