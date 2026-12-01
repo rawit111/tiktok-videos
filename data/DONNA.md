@@ -1,6 +1,6 @@
 # Donna - archivo de TikToks
 
-Actualizado 2026-12-01T07:14:12-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
+Actualizado 2026-12-01T07:42:27-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
 23 videos juzgados (48 h o más), 6 esperando.
 Medianas: 303 vistas, 7.2% likes por vista, 21.5% del video visto en promedio.
 
@@ -12,13 +12,13 @@ Medianas: 303 vistas, 7.2% likes por vista, 21.5% del video visto en promedio.
 - FOMO: 325 vistas, 8% likes, 28.6% visto, 33.7 s - de los que más retienen (con vistas sobre la mediana)
 
 ## Notas de Donna (2026-12-01)
-- THE OPEN es el mejor equilibrio: 453 vistas, 11.3% likes y 40% visto en 23 s. Copiar su largo y ritmo con tema nuevo.
-- TRADER es el récord (733 vistas), pero es un solo video: no es patrón todavía.
-- Videos de hasta 25 s: más likes (9%) y más % visto (27%, algo normal en videos cortos), n=5. Pero los de más de 35 s sacan más vistas (345.5 contra 268, n=8). Probar 20-25 s y comparar.
-- De noche rinde más: mediana 373 vistas (n=9) contra 202 al mediodía (n=12). Los videos más fuertes van a las 18:45 y 20:45.
-- #tradingforbeginners y #money van mejor (mediana 325) que #trader (186.5, n=6). Es una pista, no una prueba.
-- PREMARKET retiene poco (7.6% visto, dato provisional): mejorar los primeros 2 segundos.
-- La muestra es pequeña: 3 de cada 4 videos siguen a los modelos y 1 prueba algo distinto.
+- Repetir: largo y ritmo de THE OPEN (23 s): 453 vistas, 11.3% likes y 40.1% visto. Es un solo video, así que hay que confirmarlo.
+- Repetir de noche: mediana 373 vistas (n=9) contra 202 al mediodía (n=12). Hoy PDT RULE va a las 18:45 y CANDLES a las 20:45.
+- Temas de mentalidad (agrupados por título): 321.5 vistas y 8.5% likes (n=8) contra 285 y 6.6% en conceptos técnicos (n=9). Diferencia pequeña.
+- Etiquetas: #tradingforbeginners y #money, mediana 325 vistas (n=17 y n=13). Dejar #trader: 186.5 vistas (n=6).
+- Probar 20-27 s: hasta 25 s dan 9% likes y 27.1% visto (n=5), pero más de 35 s dan más vistas (345.5 contra 268, n=8).
+- Arreglar PREMARKET: el último publicado retuvo 7.6% (2.9 s de 38 s, 252 vistas, dato provisional). Hoy abre con un número de Nvidia.
+- Probar hoy: SUPPORT empieza con un reto al que mira. Los 4 videos de anoche todavía no tienen datos.
 
 ## Duración (medianas, grupos de 3 o más)
 - más de 35 s: n=8, 345.5 vistas, 7.8% likes, 22.7% visto

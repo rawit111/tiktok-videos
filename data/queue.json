@@ -1,6 +1,6 @@
 {
- "for_date": "2026-12-01",
- "updated": "2026-11-30T21:45:00-05:00",
+ "for_date": "2026-12-02",
+ "updated": "2026-12-01T07:42:27-05:00",
  "items": [
   {
    "title": "PDT RULE",
@@ -12,7 +12,7 @@
     "https://www.finra.org/investors/insights/intraday-margin-requirements",
     "https://www.finra.org/media-center/blog/an-update-on-finra-forward-rule-modernization-20261012"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "CANDLES",
@@ -20,7 +20,7 @@
    "angle": "explain like I'm five",
    "brief": "One candle shows open, high, low and close for one time period. Show one up candle and one down candle. No prediction claims.",
    "sources": [],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "SUPPORT",
@@ -28,7 +28,7 @@
    "angle": "one beginner skill",
    "brief": "Support is a price area where buyers have stepped in before. Mark repeated lows as a zone. It can break.",
    "sources": [],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "ORDER TYPES",
@@ -36,13 +36,80 @@
    "angle": "explain like I'm five",
    "brief": "A market order fills quickly at the available price, which can differ from the last price seen. A limit order sets the worst price accepted but may not fill. No broker recommendations.",
    "sources": [],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "JOURNAL",
    "topic": "trading journal",
    "angle": "short list",
    "brief": "Three things to write after every trade: why you entered, where the stop was, whether you followed the plan.",
+   "sources": [],
+   "status": "scheduled"
+  },
+  {
+   "title": "THE ODDS",
+   "topic": "day trading odds study",
+   "angle": "hard truth question",
+   "brief": "Study 'Day trading for a living?' (Chague, De-Losso, Giovannetti, FGV, Feb 2020): of people who started day trading Brazilian equity futures in 2013-2015 and kept going at least 300 days, 97% lost money; 0.4% earned more than a bank teller (US$54 a day). Must say it is one Brazilian futures market and that period, not US stocks. Do not generalize to all traders. Model: TRADER (evening slot).",
+   "sources": [
+    "https://ideas.repec.org/p/fgv/eesptd/525.html"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "CASH ACCOUNT",
+   "topic": "cash account settlement and freeriding",
+   "angle": "beginner how-to",
+   "brief": "In a cash account you pay in full. US stock trades settle one business day later (T+1, since May 28, 2024). Buying and then selling before paying with settled money (freeriding) is not permitted under Regulation T and the broker may freeze the account for 90 days: you can still buy but must pay in full on the trade date. Selling a stock bought with unsettled proceeds before those proceeds settle is the trap. Tell viewers to check their broker's rules. Model: BUY OR SELL.",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin",
+    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/updated-investor-bulletin-trading-cash-accounts"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "HALTS",
+   "topic": "trading halts and circuit breakers",
+   "angle": "explain like I'm five",
+   "brief": "Single stock: if it hits its price band and does not come back within 15 seconds, trading pauses 5 minutes (bands depend on price and tier). Whole market: S&P 500 down 7% or 13% before 3:25 p.m. ET pauses trading 15 minutes (not at or after 3:25); down 20% stops it for the day. Model: THE OPEN (20-25 s).",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "RSI",
+   "topic": "relative strength index basics",
+   "angle": "one beginner skill",
+   "brief": "RSI is a momentum reading comparing average gains and losses, usually over 14 periods. Above 70 is often called overbought, below 30 oversold. It can stay there a long time in strong trends and it is not a buy or sell signal by itself. Model: THE OPEN.",
+   "sources": [
+    "https://www.schwab.com/learn/story/identifying-trend-reversals-with-rsi"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "VOLUME",
+   "topic": "what trading volume shows",
+   "brief": "Volume is how many shares traded in a period; draw bars under a price line. More volume means more shares changed hands, not that price must go up or down. Model: THE OPEN (20-25 s).",
+   "angle": "",
+   "sources": [],
+   "status": "queued"
+  },
+  {
+   "title": "TRADE COSTS",
+   "topic": "overtrading costs add up",
+   "angle": "",
+   "brief": "Every trade has some cost (fees, spread). Show clearly labelled example math, checked in code, of a small per-trade cost times many trades. FINRA says all trading involves some cost and fees can significantly affect returns. Do not repeat the bid-ask spread lesson or the setting-limits video. Model: FOMO.",
+   "sources": [
+    "https://www.finra.org/investors/insights/3-ways-guard-against-excessive-trading-your-brokerage-account"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "PAPER TRADING",
+   "topic": "paper trading practice and its limits",
+   "angle": "",
+   "brief": "Practice with fake money to learn the buttons and test a plan. Limits: simulated fills can be better than real ones and fake money does not feel like real money. No broker or app recommendations, no results claims. Model: FOMO.",
    "sources": [],
    "status": "queued"
   }
