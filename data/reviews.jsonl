@@ -5,3 +5,5 @@
 {"date": "2026-11-30", "stage": "script", "title": "STOP", "round": 1, "verdict": "rejected", "notes": ["Se parece demasiado a 'setting limits', que ya se publicó. Cambiar de tema."]}
 {"date": "2026-11-30", "stage": "script", "title": "ORDER TYPES", "round": 1, "verdict": "approved", "notes": ["Reemplaza a STOP. Tema nuevo y sin recomendaciones."]}
 {"date": "2026-11-30", "stage": "script", "title": "JOURNAL", "round": 1, "verdict": "approved", "notes": ["Tema nuevo, lista corta y clara."]}
+{"date": "2026-12-01", "stage": "video", "slot": "08:35", "title": "PREMARKET", "round": 1, "verdict": "rejected", "notes": ["Falta decir que hoy Jensen Huang habla ante legisladores, sin decir que eso mueve el precio.", "En el VIX hay que decir la fecha: el 36 fue el 20 de noviembre.", "MDB salía en pantalla pero la voz no lo nombraba."]}
+{"date": "2026-12-01", "stage": "video", "slot": "08:35", "title": "PREMARKET", "round": 2, "verdict": "approved", "notes": ["Ya se menciona a Jensen Huang sin decir que mueve el precio.", "El VIX ya tiene fecha y MDB se nombra."]}

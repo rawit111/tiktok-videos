@@ -1,6 +1,6 @@
 # Donna - archivo de TikToks
 
-Actualizado 2026-12-01T07:08:49-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
+Actualizado 2026-12-01T07:14:12-05:00. Datos de Buffer leídos de TikTok: 2026-11-30T19:41-05:00.
 23 videos juzgados (48 h o más), 6 esperando.
 Medianas: 303 vistas, 7.2% likes por vista, 21.5% del video visto en promedio.
 
