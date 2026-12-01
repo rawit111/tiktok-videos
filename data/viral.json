@@ -1,0 +1,89 @@
+{
+ "updated": "2026-12-01T07:55:00-05:00",
+ "finds": [
+  {
+   "id": "lista-vacia",
+   "date": "2026-12-01",
+   "name": "La lista que se llena mientras hablas",
+   "why": "9 cuentas lo hicieron con mediana de 11 veces el alcance normal de cada cuenta.",
+   "ours": "Casillas vacías en blanco desde el segundo 1; la voz las llena una por una. Ejemplo: 4 cosas antes de entrar a un trade.",
+   "source": "https://tryvolume.app/working/money",
+   "source_name": "Volume (30 nov; vende una herramienta)",
+   "status": "nueva",
+   "used_in": ""
+  },
+  {
+   "id": "prohibido",
+   "date": "2026-12-01",
+   "name": "Prohibir el consejo de siempre y probarlo",
+   "why": "10 cuentas, mediana de 10 veces su alcance normal.",
+   "ours": "Abrir con 'Stop...' sobre un consejo común, tacharlo y demostrarlo con un número calculado o una gráfica de ejemplo.",
+   "source": "https://tryvolume.app/working/money",
+   "source_name": "Volume (30 nov; vende una herramienta)",
+   "status": "nueva",
+   "used_in": ""
+  },
+  {
+   "id": "cuenta-regresiva",
+   "date": "2026-12-01",
+   "name": "Cuenta regresiva con lo mejor al final",
+   "why": "11 cuentas, mediana de 10 veces su alcance normal.",
+   "ours": "3, 2, 1 errores de principiante; anunciar en el gancho que el peor es el último.",
+   "source": "https://tryvolume.app/working/money",
+   "source_name": "Volume (30 nov; vende una herramienta)",
+   "status": "nueva",
+   "used_in": ""
+  },
+  {
+   "id": "evento-con-fecha",
+   "date": "2026-12-01",
+   "name": "Gancho pegado a un evento con fecha",
+   "why": "6 cuentas, mediana de 23 veces su alcance normal.",
+   "ours": "Empezar con el dato o evento de hoy (Fed, empleo, earnings) con fuente oficial y explicar qué mirar, sin predecir.",
+   "source": "https://tryvolume.app/working/money",
+   "source_name": "Volume (30 nov; vende una herramienta)",
+   "status": "nueva",
+   "used_in": ""
+  },
+  {
+   "id": "hoja-resumen",
+   "date": "2026-12-01",
+   "name": "La hoja que resume todo",
+   "why": "5 cuentas, mediana de 7 veces su alcance normal.",
+   "ours": "Dibujar una hoja blanca que se completa por partes y queda entera al final para guardarla. Un solo tema.",
+   "source": "https://tryvolume.app/working/money",
+   "source_name": "Volume (30 nov; vende una herramienta)",
+   "status": "nueva",
+   "used_in": ""
+  },
+  {
+   "id": "lo-causo",
+   "date": "2026-12-01",
+   "name": "¿Esto lo causó? Respuesta con pruebas",
+   "why": "Formato en subida según ppl.studio, con pocos casos: 2 creadores, el mejor 26.5K vistas.",
+   "ours": "Pregunta sobre el movimiento del día, dos o tres pruebas dibujadas y respuesta honesta, incluso si es 'no se sabe'. Solo causas que diga una fuente.",
+   "source": "https://ppl.studio/viral-formats/tiktok-trends",
+   "source_name": "ppl.studio (noviembre)",
+   "status": "nueva",
+   "used_in": ""
+  }
+ ],
+ "skipped": [
+  {
+   "date": "2026-12-01",
+   "name": "While they're out partying",
+   "why": "Está en su pico según Virlo, pero depende del audio de otra persona. Va contra nuestro estilo."
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Bailes y trends de pareja del mes",
+   "why": "Necesitan una persona en cámara y no son de trading."
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Ganchos que prometen dinero",
+   "why": "No hacemos promesas de ganancias ni mostramos resultados inventados."
+  }
+ ],
+ "links": []
+}
