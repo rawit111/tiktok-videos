@@ -1,0 +1,48 @@
+{
+ "for_date": "2026-12-01",
+ "updated": "2026-11-30T21:10:00-05:00",
+ "items": [
+  {
+   "title": "PDT RULE",
+   "topic": "pattern day trader rule replaced",
+   "angle": "beginner how-to",
+   "brief": "FINRA replaced the pattern day trader label, day-trade count and $25,000 minimum with intraday margin standards, effective June 4, 2026. Brokers may phase in until Oct 20, 2027, so say: check your broker. Margin still carries risk; do not call it free money.",
+   "sources": [
+    "https://www.finra.org/compliance-tools/weekly-archive/04222026"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "CANDLES",
+   "topic": "reading a candlestick",
+   "angle": "explain like I'm five",
+   "brief": "One candle shows open, high, low and close for one time period. Show one up candle and one down candle. No prediction claims.",
+   "sources": [],
+   "status": "queued"
+  },
+  {
+   "title": "SUPPORT",
+   "topic": "support levels",
+   "angle": "one beginner skill",
+   "brief": "Support is a price area where buyers have stepped in before. Mark repeated lows as a zone. It can break.",
+   "sources": [],
+   "status": "queued"
+  },
+  {
+   "title": "STOP",
+   "topic": "overtrading",
+   "angle": "short mindset command",
+   "brief": "Set a max number of trades before the open and stop when reached. Costs such as the spread add up with every extra trade.",
+   "sources": [],
+   "status": "queued"
+  },
+  {
+   "title": "JOURNAL",
+   "topic": "trading journal",
+   "angle": "short list",
+   "brief": "Three things to write after every trade: why you entered, where the stop was, whether you followed the plan.",
+   "sources": [],
+   "status": "queued"
+  }
+ ]
+}
