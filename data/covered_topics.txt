@@ -25,3 +25,6 @@ it's the moment
 risk management
 now
 MACD
+bid ask spread
+position sizing
+cutting losers / moving your stop
