@@ -1,0 +1,7 @@
+{"date": "2026-11-30", "stage": "script", "title": "PDT RULE", "round": 1, "verdict": "rejected", "notes": ["Faltaba decir que para operar con margen todavía se necesitan $2,000."]}
+{"date": "2026-11-30", "stage": "script", "title": "PDT RULE", "round": 2, "verdict": "approved", "notes": ["Se agregó el mínimo de $2,000 con fuentes de FINRA."]}
+{"date": "2026-11-30", "stage": "script", "title": "CANDLES", "round": 1, "verdict": "approved", "notes": ["Tema nuevo y sin promesas."]}
+{"date": "2026-11-30", "stage": "script", "title": "SUPPORT", "round": 1, "verdict": "approved", "notes": ["Tema nuevo; aclara que el soporte puede romperse."]}
+{"date": "2026-11-30", "stage": "script", "title": "STOP", "round": 1, "verdict": "rejected", "notes": ["Se parece demasiado a 'setting limits', que ya se publicó. Cambiar de tema."]}
+{"date": "2026-11-30", "stage": "script", "title": "ORDER TYPES", "round": 1, "verdict": "approved", "notes": ["Reemplaza a STOP. Tema nuevo y sin recomendaciones."]}
+{"date": "2026-11-30", "stage": "script", "title": "JOURNAL", "round": 1, "verdict": "approved", "notes": ["Tema nuevo, lista corta y clara."]}
