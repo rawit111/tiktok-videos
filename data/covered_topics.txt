@@ -33,3 +33,8 @@ trading journal
 support levels
 pattern day trader rule replaced
 reading a candlestick
+trading halts and circuit breakers
+relative strength index basics (RSI)
+overtrading costs add up
+cash account settlement and freeriding
+day trading odds study

@@ -27,3 +27,7 @@ is not a random sample. Captions and numbers only; the videos were not watched. 
 - Never claim or imply profits, payouts or win rates we cannot prove. No paid-class or "comment for
   the tool" bait. Keep "Not financial advice" at the end.
 - Our own results (LEARNINGS.md) outrank this file once there is enough data.
+
+## Daily notes
+- 2026-12-02: FindClout (article dated 15 Sep 2026) suggests ~30-second explainers on one concept (limit orders, fractional shares) and a two-week test of number, story and question hooks; it calls the number hook a starting hypothesis, not a result. https://findclout.com/blog/trading-apps-tiktok-marketing
+- 2026-12-02: daytrading.com report card (page shows 'Updated 9 Jun 2026', 'Reviewed 12 Nov 2026'): 3 in 4 of the top videos in its sample got a grade of C or worse; its best-graded topics were compounding and salary breakdowns (grades, not views). Reason to keep every fact sourced. https://www.daytrading.com/tiktok/report-card

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:55:00-05:00",
+ "updated": "2026-12-02T09:20:00-05:00",
  "finds": [
   {
    "id": "lista-vacia",
@@ -66,6 +66,17 @@
    "source_name": "ppl.studio (noviembre)",
    "status": "nueva",
    "used_in": ""
+  },
+  {
+   "id": "gancho-a-prueba",
+   "date": "2026-12-02",
+   "name": "Probar tres ganchos: número, historia y pregunta",
+   "why": "FindClout (15 sep 2026) recomienda probar ganchos de número, historia y pregunta durante dos semanas; dice que el de número 'tiende a funcionar' y lo presenta como hipótesis, sin dar resultados.",
+   "ours": "Anotar el tipo de gancho de cada video en data/log.jsonl y comparar medianas cuando haya 48 h de datos. Sin historias personales inventadas.",
+   "source": "https://findclout.com/blog/trading-apps-tiktok-marketing",
+   "source_name": "FindClout",
+   "status": "nueva",
+   "used_in": ""
   }
  ],
  "skipped": [
@@ -83,6 +94,11 @@
    "date": "2026-12-01",
    "name": "Ganchos que prometen dinero",
    "why": "No hacemos promesas de ganancias ni mostramos resultados inventados."
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Historias tipo 'convertí $500 en...'",
+   "why": "La misma página lo desaconseja: promete dinero y mostraría resultados que no tenemos."
   }
  ],
  "links": []

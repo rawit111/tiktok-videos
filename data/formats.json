@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:20:00-05:00",
+ "updated": "2026-12-02T09:20:00-05:00",
  "formats": [
   {
    "id": "mito",
@@ -151,6 +151,18 @@
    "name": "Encuentra el error",
    "idea": "Una gráfica de ejemplo con un fallo escondido y reloj para buscarlo.",
    "how": "Velas, timer de 3 s y circle con fx pop sobre el error."
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Semáforo de tres luces",
+   "idea": "Tres luces que se encienden una por una y la última decide si la idea pasa o no.",
+   "how": "Tres elementos circle con fx pop y at escalonado; al final check o cross sobre la que corresponde."
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Dos relojes a la vez",
+   "idea": "Dos cuentas regresivas lado a lado: lo que tarda el plan contra lo que tarda el impulso.",
+   "how": "Dos elementos timer de 3 s en x=300 y x=780; al terminar, check en uno y cross en el otro con enter flash en la escena siguiente."
   }
  ]
 }
