@@ -1,6 +1,6 @@
 {
- "for_date": "2026-12-02",
- "updated": "2026-12-01T07:42:27-05:00",
+ "for_date": "2026-12-03",
+ "updated": "2026-12-02T09:45:00-05:00",
  "items": [
   {
    "title": "PDT RULE",
@@ -54,7 +54,7 @@
    "sources": [
     "https://ideas.repec.org/p/fgv/eesptd/525.html"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "CASH ACCOUNT",
@@ -65,7 +65,7 @@
     "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin",
     "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/updated-investor-bulletin-trading-cash-accounts"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "HALTS",
@@ -75,7 +75,7 @@
    "sources": [
     "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "RSI",
@@ -85,7 +85,7 @@
    "sources": [
     "https://www.schwab.com/learn/story/identifying-trend-reversals-with-rsi"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "VOLUME",
@@ -103,7 +103,7 @@
    "sources": [
     "https://www.finra.org/investors/insights/3-ways-guard-against-excessive-trading-your-brokerage-account"
    ],
-   "status": "queued"
+   "status": "scheduled"
   },
   {
    "title": "PAPER TRADING",
@@ -111,6 +111,36 @@
    "angle": "",
    "brief": "Practice with fake money to learn the buttons and test a plan. Limits: simulated fills can be better than real ones and fake money does not feel like real money. No broker or app recommendations, no results claims. Model: FOMO.",
    "sources": [],
+   "status": "queued"
+  },
+  {
+   "title": "STOP LIMIT",
+   "topic": "stop vs stop-limit order",
+   "angle": "hard truth question",
+   "brief": "A stop order becomes a market order once the stop price is reached, so the fill can be well away from the stop price in a fast move or gap. A stop-limit becomes a limit order at the stop trigger: it fills at the limit price or better, but may not fill at all, so you can stay in a falling position. Either can be triggered by a brief swing. Firms differ on whether they trigger on last sale or quotes: check your broker. Do not repeat the market-vs-limit or moving-your-stop videos; focus on what each stop type does when price jumps past it. No broker recommendations. Model: THE OPEN (20-25 s).",
+   "sources": [
+    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-stop-stop-limit-trailing-stop"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "MARGIN CALL",
+   "topic": "margin call triggers",
+   "angle": "explain like I'm five",
+   "brief": "Under FINRA rules equity in a margin account holding only margin stocks must stay at or above 25% of the market value of the securities; firms can set higher house requirements (30-40%) and raise them any time without notice. A call can come from a trade that creates a deficit, a fall in account value, or a house requirement increase. The firm is NOT required to notify you before selling, may sell enough to repay the loan, and does not have to let you choose what is sold. Use clearly labelled EXAMPLE numbers checked in code. Do not say losses can exceed the deposit (source does not state it). Model: BUY OR SELL.",
+   "sources": [
+    "https://www.finra.org/investors/insights/margin-calls"
+   ],
+   "status": "queued"
+  },
+  {
+   "title": "WASH SALE",
+   "topic": "wash sale rule",
+   "angle": "beginner how-to",
+   "brief": "A wash sale is selling a security at a loss and buying a substantially identical security within 30 days before or after the sale (also by buying a contract or option to buy it). IRS rules prohibit deducting a loss from a wash sale. The window covers 30 days before and after, so it is a 61-day span counting the sale day (verify arithmetic in code). Say: US tax rule, not tax advice, check IRS Publication 550 or a tax professional. Do not describe what happens to the disallowed loss afterwards. Model: FOMO.",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/wash-sales"
+   ],
    "status": "queued"
   }
  ]

@@ -20,8 +20,8 @@
    "ours": "Abrir con 'Stop...' sobre un consejo común, tacharlo y demostrarlo con un número calculado o una gráfica de ejemplo.",
    "source": "https://tryvolume.app/working/money",
    "source_name": "Volume (30 nov; vende una herramienta)",
-   "status": "nueva",
-   "used_in": ""
+   "status": "usada",
+   "used_in": "RSI"
   },
   {
    "id": "cuenta-regresiva",
